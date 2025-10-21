@@ -1,0 +1,39 @@
+
+
+.header{
+    height: 12vh;
+    width: 100vw;
+    background-color: aqua;
+}
+
+
+
+.nav-bar{
+    height: 7vh;
+    width: 100vw;
+    background-color: blue;
+    
+}
+
+
+
+.section1{
+    height: 81vh;
+    width: 25vw;
+    background-color: chartreuse;
+}
+
+
+
+.section2{
+    height: 81vh;
+    width: 50vw;
+    background-color: rebeccapurple;
+}
+
+
+.section3{
+    height: 81vh;
+    width: 25vw;
+    background-color: gold;
+}
